@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd" id="WebApp_ID" version="5.0">
+  <display-name>ServletConfig_ServletContext</display-name>
+  <context-param>
+  	<param-name>msg</param-name>
+  	<param-value>Hi this is Servlet Class</param-value>
+  </context-param>
+  <servlet>
+  	<servlet-name>FirstServlet</servlet-name>
+  	<servlet-class>com.example.FirstServlet</servlet-class>
+  	<init-param>
+  		<param-name>msg1</param-name>
+  		<param-value>Welcome to First Servlet</param-value>
+  	</init-param>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>FirstServlet</servlet-name>
+  <url-pattern>/FirstServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  	<servlet-name>SecondServlet</servlet-name>
+  	<servlet-class>com.example.SecondServlet</servlet-class>
+  	<init-param>
+  		<param-name>msg2</param-name>
+  		<param-value>Welcome to Second Servlet</param-value>
+  	</init-param>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>SecondServlet</servlet-name>
+  <url-pattern>/SecondServlet</url-pattern>
+  </servlet-mapping>
+  
+   <servlet>
+  	<servlet-name>ServletOne</servlet-name>
+  	<servlet-class>com.test.ServletOne</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>ServletOne</servlet-name>
+  <url-pattern>/ServletOne</url-pattern>
+  </servlet-mapping>
+  
+   <servlet>
+  	<servlet-name>ServletTwo</servlet-name>
+  	<servlet-class>com.test.ServletTwo</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>ServletTwo</servlet-name>
+  <url-pattern>/ServletTwo</url-pattern>
+  </servlet-mapping>
+</web-app>
